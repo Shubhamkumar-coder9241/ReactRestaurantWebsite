@@ -11,6 +11,9 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
+    "gsap": "^3.15.0",
+    "locomotive-scroll": "^5.0.1",
+    "mouse-follower": "^1.1.2",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "react-router-dom": "^7.18.2",

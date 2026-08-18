@@ -3,15 +3,14 @@ import Home from "./Pages/Home";
 import Gallery from "./Pages/Gallery";
 import Event from "./Pages/Event";
 import Menu from "./Pages/Menu";
+import Navbar from "./Component/Navbar/Navbar";
 
 
 const App = () => {
   return (
     <div>
-      <h1 class="text-3xl font-bold underline">
-        Hello world!
-      </h1>
-      <Home/>
+      
+      <Navbar/>
 
       <Routes>
         <Route path="/" element={<Home/>}></Route>
